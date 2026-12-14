@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "D:\\Mern Projects\\Full Project\\Backend Service\\logs\\.487bd02116542f3326fa2edb4da781f1ffa296ec-audit.json",
+    "files": [
+        {
+            "date": 1796808181138,
+            "name": "D:\\Mern Projects\\Full Project\\Backend Service\\logs\\application-2026-12-09.log",
+            "hash": "366e2f400907f2e582dbfae876488db0c0e9b21177fc726625d21ffbdac04216"
+        },
+        {
+            "date": 1796978113990,
+            "name": "D:\\Mern Projects\\Full Project\\Backend Service\\logs\\application-2026-12-11.log",
+            "hash": "505aea05e922a58ee343341f15ac46f2f81747090b62c652741987e24b99237e"
+        },
+        {
+            "date": 1797062559767,
+            "name": "D:\\Mern Projects\\Full Project\\Backend Service\\logs\\application-2026-12-12.log",
+            "hash": "37611f8a38d844075d73362503cf3ef9d4c97d9035746baf67c70cb79a5140e3"
+        }
+    ],
+    "hashType": "sha256"
+}

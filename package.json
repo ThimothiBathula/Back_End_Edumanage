@@ -1,0 +1,53 @@
+{
+  "name": "backend-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:unit": "jest --runInBand --testPathIgnorePatterns=db.integration.test.js",
+    "test:db": "jest --runInBand tests/db.integration.test.js",
+    "backup:run": "node backup/cli.js --tier=auto",
+    "backup:daily": "node backup/cli.js --tier=daily",
+    "backup:weekly": "node backup/cli.js --tier=weekly",
+    "backup:monthly": "node backup/cli.js --tier=monthly",
+    "backup:keygen": "node backup/oauthHelper.js generate-key",
+    "backup:oauth-url": "node backup/oauthHelper.js auth-url",
+    "backup:oauth-exchange": "node backup/oauthHelper.js exchange",
+    "backup:restore": "node backup/restore.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "axios": "^1.15.2",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^1.41.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.4.1",
+    "googleapis": "^191.0.0",
+    "helmet": "^8.1.0",
+    "joi": "^18.1.2",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.1",
+    "multer-storage-cloudinary": "^4.0.0",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.7",
+    "prisma": "^5.22.0",
+    "winston": "^3.19.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.3.2"
+  }
+}

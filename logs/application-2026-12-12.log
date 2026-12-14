@@ -1,0 +1,2 @@
+{"level":"info","message":"Database backup job starting","runId":"87766f03ced2","tiers":["daily"],"timestamp":"2026-12-12T13:34:43.738+05:30"}
+{"errorCode":null,"level":"error","message":"Database backup job failed C:\\Program Files\\PostgreSQL\\16\\bin\\pg_dump.exe exited with code 1: pg_dump: error: aborting because of server version mismatch\r\npg_dump: detail: server version: 17.12; pg_dump version: 16.1","runId":"87766f03ced2","timestamp":"2026-12-12T13:34:47.543+05:30"}
